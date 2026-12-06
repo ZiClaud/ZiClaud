@@ -63,6 +63,6 @@
 
 <div id="stats" align="right">
 
-###### Coding since 2020
+###### Hand-coded from 2020 to 2026
 
 </div>
